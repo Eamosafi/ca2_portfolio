@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>My Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS-->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bootstrap Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#about">About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#education">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience">Work Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#hobbies">Hobbies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="py-5 text-center">
+    <div class="container">
+      <img src="img/profile.png" alt="Eamonn Alsafi" class="rounded-circle hero-img mb-3" />
+
+      <h1 class="display-5 fw-bold">Eamonn Alsafi</h1>
+      <p class="lead text-muted mb-4">Final Year Computing Student - Below is a short portfolio summary; download my CV or get in touch.</p>
+
+      <p>
+        <a href="files/eamonnalsafi_cv.pdf" class="btn btn-primary btn-lg me-2" role="button" target="_blank" rel="noopener">Download CV</a>
+        <a href="#contact" class="btn btn-outline-secondary btn-lg" role="button">Contact</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h2 mb-4">About Me</h2>
+      
+      <div class="row g-4">
+        <!-- Main content -->
+        <div class="col-lg-8">
+          <p class="lead text-muted mb-4">I’m a 23-year-old Computing student with a strong interest in new and upcoming technologies. I enjoy exploring how new tools and trends can solve real-world problems and improve everyday experiences. Outside of tech, I like to stay active by working out and spending time socialising with friends.</p>
+
+          <h3 class="h5 mb-3">Highlights</h3>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Staying active and working out</li>
+            <li class="mb-2"><i class="bi bi-code-slash text-primary me-2"></i>Testing out new technologies and coding</li>
+            <li class="mb-2"><i class="bi bi-people-fill text-primary me-2"></i>Socialising and relaxing with friends</li>
+          </ul>
+        </div>
+
+        <!-- Information card -->
+        <div class="col-lg-4">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h5 class="card-title mb-0">Information</h5>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled">
+                <li class="mb-2"><strong>Location:</strong> Dublin, Ireland</li>
+                <li class="mb-2"><strong>Degree:</strong> BSc Computing</li>
+                <li class="mb-0"><strong>Email:</strong> <a href="mailto:x00217099@mytudublin.ie">x00217099@mytudublin.ie</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-5">
+    <div class="container">
+      <h2 class="h2 mb-5">Education</h2>
+
+      <!-- Main Degree Card -->
+      <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body p-4">
+          <div class="row">
+            <div class="col-lg-6">
+              <h5 class="card-title fw-bold">BSc (Honours) Level 8</h5>
+              <p class="h6 text-primary mb-2">Computing (IT Management)</p>
+              <p class="text-muted mb-1">Technological University Dublin</p>
+              <p class="text-muted fw-bold">2022 – 2026</p>
+            </div>
+            <div class="col-lg-6">
+              <h6 class="fw-bold mb-3">Key Modules Taken</h6>
+              <div class="row">
+                <div class="col-md-6">
+                  <ul class="list-unstyled small">
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Software Quality & Assurance - B+</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>IT Service Management - B-</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Database Technologies (SQL) - B</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Networking (Linux) - A</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Networking (Switching & Routing) - C</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="list-unstyled small">
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Information Security - C+</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Discrete Mathematics - A</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Management Science - B</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>IT Scripting - C</li>
+                    <li class="mb-1"><i class="bi bi-check-lg text-success me-1"></i>Client Side Web Dev - C+</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="card border-0 shadow-sm">
+        <div class="card-header bg-primary text-white fw-bold">
+          Certifications
+        </div>
+        <div class="card-body">
+          <div class="row g-3">
+            <div class="col-md-4 text-center">
+              <i class="bi bi-award text-primary fs-2 mb-2"></i>
+              <p class="fw-bold">Linux Essentials</p>
+            </div>
+            <div class="col-md-4 text-center">
+              <i class="bi bi-award text-primary fs-2 mb-2"></i>
+              <p class="fw-bold">Networking Fundamentals</p>
+            </div>
+            <div class="col-md-4 text-center">
+              <i class="bi bi-award text-primary fs-2 mb-2"></i>
+              <p class="fw-bold">Networking (Switching & Routing)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h2 mb-4">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/project1.png" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <h5 class="card-title">Stadium Crowd Control</h5>
+              <p class="card-text">As part of my Year 2 Project, I developed a web application using HTML, CSS, and JavaScript. A database was linked to the web application through SupaBase. The project was a sensor to track how many attendees were entering and leaving stadiums from around the world.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/project2.png" class="card-img-top" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title">TCE.IE</h5>
+              <p class="card-text">In my prior job, I assisted in developing "The Cartridge Expert's" new website. I created the home page and assisted with uploading products through wordpress. I also created blogs on the website through wordpress. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/project3.png" class="card-img-top" alt="Project 3">
+            <div class="card-body">
+              <h5 class="card-title">DevOps - CI/CD Pipeline</h5>
+              <p class="card-text">Created a CI/CD Pipeline for a python calculator application. Pushed work on GitHub and automated tests through Azure Pipelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section id="experience" class="py-5">
+    <div class="container">
+      <h2 class="h2 mb-5 text-center">Work Experience</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <!-- Job 1 -->
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex align-items-center">
+                <img src="img/dafm.jpg" alt="Department of Agriculture" class="me-3 rounded" style="width: 60px; height: 60px; object-fit: contain;">
+                <div>
+                  <h5 class="card-title mb-1">Internship at Department of Agriculture</h5>
+                  <p class="text-muted small mb-1">Jan 2025 - August 2025</p>
+                  <p class="card-text mb-0">
+                    <ul class="mb-0">
+                      <li>Helpdesk shifts providing technical support to staff</li>
+                      <li>Configuring new user accounts and permissions</li>
+                      <li>Assisting with IT troubleshooting and issue resolution</li>
+                      <li>Managing administrative IT systems and databases</li>
+                      <li>Participating in IT projects and system updates</li>
+                      <li>Handling data entry and logging for IT operations</li>
+                      <li>Supporting hardware and software maintenance tasks</li>
+                      <li>Collaborating with team on administrative processes</li>
+                    </ul>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mb-4">
+            <i class="bi bi-arrow-up-circle-fill text-primary fs-2"></i>
+          </div>
+
+          <!-- Job 2 -->
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex align-items-center">
+                <img src="img/tce.png" alt="The Cartridge Expert" class="me-3 rounded" style="width: 60px; height: 60px; object-fit: contain;">
+                <div>
+                  <h5 class="card-title mb-1">The Cartridge Expert</h5>
+                  <p class="text-muted small mb-1">Sep 2022 - Dec 2024</p>
+                  <p class="card-text mb-0">
+                    <ul class="mb-0">
+                      <li>Managing and maintaining all aspects of the business</li>
+                      <li>Handling large sums of money</li>
+                      <li>Regularly updating the website with new products and pricing</li>
+                      <li>Logging customer data</li>
+                      <li>Fixing printers and laptops</li>
+                      <li>Providing phone support, Incoming and outgoing calls</li>
+                      <li>Printing, Photocopying, Scanning</li>
+                      <li>Actively assisted in developing and designing the business's website, contributing to its functionality and user interface enhancements.</li>
+                    </ul>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mb-4">
+            <i class="bi bi-arrow-up-circle-fill text-primary fs-2"></i>
+          </div>
+
+          <!-- Job 3 -->
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <div class="d-flex align-items-center">
+                <img src="img/nissan.png" alt="Nissan" class="me-3 rounded" style="width: 60px; height: 60px; object-fit: contain;">
+                <div>
+                  <h5 class="card-title mb-1">Nissan Sales</h5>
+                  <p class="text-muted small mb-1">Summer 2022 (3 months)</p>
+                  <p class="card-text mb-0">
+                    <ul class="mb-0">
+                      <li>Customer consultations and assessing vehicle needs</li>
+                      <li>Demonstrating vehicle features and capabilities</li>
+                      <li>Negotiating prices and financing options</li>
+                      <li>Closing sales and processing transactions</li>
+                      <li>Maintaining customer relationships and follow-ups</li>
+                      <li>Meeting daily and monthly sales targets</li>
+                      <li>Managing showroom inventory and displays</li>
+                      <li>Providing after-sales support and service information</li>
+                    </ul>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <h2 class="h2 mb-5 text-center">Skills & Strengths</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h3 class="h4 mb-4">Strengths</h3>
+          <div class="mb-4">
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-people-fill text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Team Collaboration</h5>
+                <p class="mb-0">A team player, fostering unity, and channelling collective strengths towards shared goals, ensuring seamless collaboration and impactful outcomes.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-chat-dots-fill text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Customer Interaction</h5>
+                <p class="mb-0">Highly skilled in customer interaction: Excelling in addressing needs, forging connections, and ensuring satisfaction for an exceptional customer experience.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-cpu-fill text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Tech-Savvy</h5>
+                <p class="mb-0">I am tech-savvy, capable of understanding and utilizing new IT concepts effectively. I enjoy learning about the latest technological advancements and can comfortably handle various software and hardware tasks.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="h4 mb-4">Skills</h3>
+          <div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-person-heart text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Customer-Centric Approach</h5>
+                <p class="mb-0">Focused on understanding and meeting customer needs to deliver exceptional service and satisfaction.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-lightbulb-fill text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Problem-Solving</h5>
+                <p class="mb-0">Analytical thinker, effectively identifying issues and implementing creative solutions.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="bi bi-arrow-repeat text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Adaptability</h5>
+                <p class="mb-0">Flexible and resilient, thriving in changing environments and tackling new challenges!</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start">
+              <i class="bi bi-people text-primary me-3 fs-2"></i>
+              <div>
+                <h5 class="h6 mb-2">Teamwork</h5>
+                <p class="mb-0">Collaborative team player, contributing to group success through communication and mutual support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies" class="py-5">
+    <div class="container">
+      <h2 class="h2 mb-5 text-center">Hobbies</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-music-note-beamed text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Creating Music</h5>
+              <p class="card-text">Producing tracks and experimenting with sounds using FX Studio.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-people-fill text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Socialising</h5>
+              <p class="card-text">Enjoying time with friends and family, building connections and creating quality memories.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-trophy-fill text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Watching Football</h5>
+              <p class="card-text">Following matches, cheering for Liverpool, and appreciating the excitement of the game.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-book-fill text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Reading</h5>
+              <p class="card-text">Interest into books on technology, fiction, and self-improvement to expand knowledge.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-controller text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Gaming</h5>
+              <p class="card-text">Playing video games to relax,and enjoy virtual worlds.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-egg-fried text-primary fs-1 mb-3"></i>
+              <h5 class="card-title">Cooking</h5>
+              <p class="card-text">Experimenting with new recipes and flavors to cook meals for friends and family.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Section -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="h2 mb-5 text-center">Contact</h2>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Phone -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-telephone-fill text-primary fs-1 mb-3"></i>
+            <h5 class="card-title">Phone</h5>
+            <p class="card-text mb-1">Call or message anytime.</p>
+            <a href="tel:0896054634" class="text-decoration-none fw-semibold">089 605 4634</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-envelope-fill text-primary fs-1 mb-3"></i>
+            <h5 class="card-title">Email</h5>
+            <p class="card-text mb-1">Best way to reach me for projects.</p>
+            <a href="mailto:x00217099@mytudublin.ie" class="text-decoration-none fw-semibold">
+              x00217099@mytudublin.ie
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="bi bi-linkedin text-primary fs-1 mb-3"></i>
+            <h5 class="card-title">LinkedIn</h5>
+            <p class="card-text mb-1">Connect professionally and view my experience.</p>
+            <a href="https://www.linkedin.com" target="_blank" class="text-decoration-none fw-semibold">
+              https://www.linkedin.com/in/eamonn-alsafi
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <!-- Javascript -->
+  <script src="js/myScripts.js"></script>
+</body>
+<footer class="py-3 bg-light mt-5">
+  <div class="container text-center">
+    <span class="text-muted">&copy; 2025 - Eamonn Alsafi</span>
+  </div>
+</footer>
+
+</html>

@@ -1,0 +1,64 @@
+/* Apply Poppins font globally */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* hero image sizing */
+.hero-img {
+	width: 120px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 50%;
+	border: 3px solid rgba(255,255,255,0.06);
+	box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #cacef6; 
+}
+
+#about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff; 
+}
+
+#education {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #cacef6; 
+}
+
+#projects {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #cacef6; 
+}
+
+/* Hover effect for cards */
+.card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+#experience {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #cacef6; 
+}
+
+#hobbies {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #cacef6; 
+}
+
